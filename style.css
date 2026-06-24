@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: linear-gradient(
+        135deg,
+        #7b2ff7,
+        #4f46e5,
+        #2563eb
+    );
+}
+
+.todo-card{
+    width:420px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:34px;
+    font-weight:700;
+}
+
+.input-box{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input{
+    padding:12px;
+    border:2px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+    outline:none;
+}
+
+input:focus{
+    border-color:#4f46e5;
+}
+
+.input-box button{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    background:linear-gradient(to right,#7b2ff7,#2563eb);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.input-box button:hover{
+    opacity:0.9;
+}
+
+ul{
+    margin-top:20px;
+}
+
+li{
+    list-style:none;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 10px;
+    border-bottom:1px solid #eee;
+}
+
+.task-text{
+    flex:1;
+    font-size:16px;
+}
+
+.actions{
+    display:flex;
+    gap:8px;
+}
+
+.edit-btn{
+    background:#7b2ff7;
+    color:white;
+    border:none;
+    padding:7px 14px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.delete-btn{
+    background:#ff5733;
+    color:white;
+    border:none;
+    padding:7px 14px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.edit-btn:hover,
+.delete-btn:hover{
+    opacity:0.8;
+}
